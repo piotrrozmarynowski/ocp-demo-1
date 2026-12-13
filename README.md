@@ -2,7 +2,7 @@
 
 Aplikacja demo do uruchomienia w openshift.
 
-Pokazuje "Hello world" + datę i czas uruchomienia.
+Pokazuje "Hello world" + dane poda.
 
 ## Instalacja
 ```bash
@@ -11,4 +11,3 @@ oc new-app nodejs~https://github.com/piotrrozmarynowski/ocp-demo-1.git --name=oc
 oc expose svc/ocp-demo-1
 oc get route ocp-demo-1
 ```
-
