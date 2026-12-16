@@ -61,7 +61,7 @@ function render() {
   </style>
 </head>
 <body>
-  <h1>Hello world</h1>
+  <h1>Hello world v2</h1>
   <h3>${APP_NAME}</h3>
   <table>
 ${rows}
